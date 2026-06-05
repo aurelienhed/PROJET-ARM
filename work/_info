@@ -1,0 +1,664 @@
+m255
+K4
+z2
+!s11e vcom 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/Users/edonp/Downloads/Aurélien/Aurélien
+Eext24to32
+Z0 w1779464358
+Z1 DPx4 ieee 11 numeric_std 0 22 aU^R8eGcicLcUFIaBQSL>3
+Z2 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z3 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 90
+Z4 dC:/Users/edonp/Documents/Projet ARM/PROJET ARM
+Z5 8C:/Users/edonp/Documents/Projet ARM/PROJET ARM/src/unit_instruction/ext24to32.vhd
+Z6 FC:/Users/edonp/Documents/Projet ARM/PROJET ARM/src/unit_instruction/ext24to32.vhd
+l0
+L6 1
+VXhLP>Z5DUj0]:<zN>I;Wm2
+!s100 E<bROI;1P@K2nlLIDNH^;1
+Z7 OV;C;2020.1;71
+32
+Z8 !s110 1779727807
+!i10b 1
+Z9 !s108 1779727807.000000
+Z10 !s90 -reportprogress|300|-work|work|C:/Users/edonp/Documents/Projet ARM/PROJET ARM/src/unit_instruction/ext24to32.vhd|
+Z11 !s107 C:/Users/edonp/Documents/Projet ARM/PROJET ARM/src/unit_instruction/ext24to32.vhd|
+!i113 1
+Z12 o-work work
+Z13 tExplicit 1 CvgOpt 0
+Abehaviorial
+R1
+R2
+R3
+Z14 DEx4 work 9 ext24to32 0 22 XhLP>Z5DUj0]:<zN>I;Wm2
+!i122 90
+l19
+L18 4
+V;oWY?oN]nn86VN[n=B:5]3
+!s100 R`KUHSnG4n<TYOJ=4Zj[a2
+R7
+32
+R8
+!i10b 1
+R9
+R10
+R11
+!i113 1
+R12
+R13
+Einstruction_memory
+Z15 w1779463326
+R1
+R2
+R3
+!i122 91
+R4
+Z16 8C:/Users/edonp/Documents/Projet ARM/PROJET ARM/src/unit_instruction/instruction_memory.vhd
+Z17 FC:/Users/edonp/Documents/Projet ARM/PROJET ARM/src/unit_instruction/instruction_memory.vhd
+l0
+L6 1
+VbR75kc`G69m3NobBMUWk03
+!s100 J=2VijNIWIe^AT<GH?]D;0
+R7
+32
+R8
+!i10b 1
+R9
+Z18 !s90 -reportprogress|300|-work|work|C:/Users/edonp/Documents/Projet ARM/PROJET ARM/src/unit_instruction/instruction_memory.vhd|
+Z19 !s107 C:/Users/edonp/Documents/Projet ARM/PROJET ARM/src/unit_instruction/instruction_memory.vhd|
+!i113 1
+R12
+R13
+Artl
+R1
+R2
+R3
+Z20 DEx4 work 18 instruction_memory 0 22 bR75kc`G69m3NobBMUWk03
+!i122 91
+l39
+L14 28
+V^JT1Q<7KiS7`=kAfL?J953
+!s100 ObLJ<JB0:K2@LBbW5Ca563
+R7
+32
+R8
+!i10b 1
+R9
+R18
+R19
+!i113 1
+R12
+R13
+Emajpc
+Z21 w1779561601
+R1
+R2
+R3
+!i122 92
+R4
+Z22 8C:/Users/edonp/Documents/Projet ARM/PROJET ARM/src/unit_instruction/majPC.vhd
+Z23 FC:/Users/edonp/Documents/Projet ARM/PROJET ARM/src/unit_instruction/majPC.vhd
+l0
+L5 1
+VmkmYW2i1`Q484Gz`b9`Zi1
+!s100 U[ECQ1Wc4FVmMo@0<>lF]1
+R7
+32
+R8
+!i10b 1
+R9
+Z24 !s90 -reportprogress|300|-work|work|C:/Users/edonp/Documents/Projet ARM/PROJET ARM/src/unit_instruction/majPC.vhd|
+Z25 !s107 C:/Users/edonp/Documents/Projet ARM/PROJET ARM/src/unit_instruction/majPC.vhd|
+!i113 1
+R12
+R13
+Atest
+Z26 DEx4 work 7 mux2to1 0 22 gE<ncniCQ[ZPPW8P0hn3_0
+R1
+R2
+R3
+Z27 DEx4 work 5 majpc 0 22 mkmYW2i1`Q484Gz`b9`Zi1
+!i122 92
+l21
+Z28 L15 22
+V^o`WY^oRzNG2L@]j;KIVf0
+!s100 :0PkK1aJ`TACaS]ojkP>D0
+R7
+32
+R8
+!i10b 1
+R9
+R24
+R25
+!i113 1
+R12
+R13
+Ememory
+Z29 w1779458796
+R1
+R2
+R3
+!i122 57
+R4
+Z30 8C:/Users/edonp/Documents/Projet ARM/PROJET ARM/src/memory.vhd
+Z31 FC:/Users/edonp/Documents/Projet ARM/PROJET ARM/src/memory.vhd
+l0
+L6 1
+Va5hCcPlH50=DmU1n_NcM<0
+!s100 E1<bm>89clzzc1ZJ_^5j]0
+R7
+32
+Z32 !s110 1779458797
+!i10b 1
+Z33 !s108 1779458797.000000
+Z34 !s90 -reportprogress|300|-work|work|C:/Users/edonp/Documents/Projet ARM/PROJET ARM/src/memory.vhd|
+Z35 !s107 C:/Users/edonp/Documents/Projet ARM/PROJET ARM/src/memory.vhd|
+!i113 1
+R12
+R13
+Abehaviorial
+R1
+R2
+R3
+DEx4 work 6 memory 0 22 a5hCcPlH50=DmU1n_NcM<0
+!i122 57
+l33
+L21 40
+VC8HVczHEd;hkbD2zgP<]n1
+!s100 eZ;YMTQGN=Hi^]P>NjaA]2
+R7
+32
+R32
+!i10b 1
+R33
+R34
+R35
+!i113 1
+R12
+R13
+Emux2to1
+Z36 w1779453729
+R1
+R2
+R3
+!i122 93
+R4
+Z37 8C:/Users/edonp/Documents/Projet ARM/PROJET ARM/src/unit_instruction/mux2to1.vhd
+Z38 FC:/Users/edonp/Documents/Projet ARM/PROJET ARM/src/unit_instruction/mux2to1.vhd
+l0
+L5 1
+VgE<ncniCQ[ZPPW8P0hn3_0
+!s100 Z^EP[;Ah?knSLhLG3cUbj1
+R7
+32
+Z39 !s110 1779727808
+!i10b 1
+R9
+Z40 !s90 -reportprogress|300|-work|work|C:/Users/edonp/Documents/Projet ARM/PROJET ARM/src/unit_instruction/mux2to1.vhd|
+Z41 !s107 C:/Users/edonp/Documents/Projet ARM/PROJET ARM/src/unit_instruction/mux2to1.vhd|
+!i113 1
+R12
+R13
+Abehaviorial
+R1
+R2
+R3
+R26
+!i122 93
+l17
+L16 15
+V91jTS@SH@n_z@l>:[<50a1
+!s100 N3aIhRMH5i[0G2GYRD9[e2
+R7
+32
+R39
+!i10b 1
+R9
+R40
+R41
+!i113 1
+R12
+R13
+Ereg
+Z42 w1778493708
+R1
+R2
+R3
+!i122 13
+Z43 dC:/Users/edonp/Downloads/Aurelien/Aurelien
+Z44 8src/banc_registres_x32.vhd
+Z45 Fsrc/banc_registres_x32.vhd
+l0
+L5 1
+VO7VU7S@9baDZZ?NNQn_^e3
+!s100 0l5gd=789kj5F];ii1m2N1
+R7
+31
+Z46 !s110 1778493715
+!i10b 1
+Z47 !s108 1778493715.000000
+Z48 !s90 -reportprogress|300|-work|work|-93|src/banc_registres_x32.vhd|
+Z49 !s107 src/banc_registres_x32.vhd|
+!i113 1
+Z50 o-work work -93
+R13
+Av1
+R1
+R2
+R3
+DEx4 work 3 reg 0 22 O7VU7S@9baDZZ?NNQn_^e3
+!i122 13
+l38
+L20 35
+VE[znXcPV0oOXCkT>3lIkL2
+!s100 <6VR:?89hB_K3GK`f65Dj1
+R7
+31
+R46
+!i10b 1
+R47
+R48
+R49
+!i113 1
+R50
+R13
+Ereg32
+Z51 w1779733999
+R1
+R2
+R3
+!i122 110
+R4
+Z52 8C:/Users/edonp/Documents/Projet ARM/PROJET ARM/src/unit_ctrl/reg32.vhd
+Z53 FC:/Users/edonp/Documents/Projet ARM/PROJET ARM/src/unit_ctrl/reg32.vhd
+l0
+L6 1
+VZJJK;5dK9Bfe?jFCE3=:Z3
+!s100 glz8f[Rf2DA3?oTbhK0T<0
+R7
+32
+Z54 !s110 1779734039
+!i10b 1
+Z55 !s108 1779734039.000000
+Z56 !s90 -reportprogress|300|-work|work|C:/Users/edonp/Documents/Projet ARM/PROJET ARM/src/unit_ctrl/reg32.vhd|
+Z57 !s107 C:/Users/edonp/Documents/Projet ARM/PROJET ARM/src/unit_ctrl/reg32.vhd|
+!i113 1
+R12
+R13
+Artl
+R1
+R2
+R3
+Z58 DEx4 work 5 reg32 0 22 ZJJK;5dK9Bfe?jFCE3=:Z3
+!i122 110
+l26
+Z59 L19 25
+Z60 V6@^S;0I1g9NIEnij5W[Cb0
+Z61 !s100 ohhL5ECHF<3ka<K=0F4`D0
+R7
+32
+R54
+!i10b 1
+R55
+R56
+R57
+!i113 1
+R12
+R13
+Eregpc
+Z62 w1779561571
+R1
+R2
+R3
+!i122 94
+R4
+Z63 8C:/Users/edonp/Documents/Projet ARM/PROJET ARM/src/unit_instruction/registre_PC.vhd
+Z64 FC:/Users/edonp/Documents/Projet ARM/PROJET ARM/src/unit_instruction/registre_PC.vhd
+l0
+L5 1
+V5<XEF7CSCzVkOzCcETO_z2
+!s100 WXA8ZA<^Xf;S_YZkYV91c2
+R7
+32
+R39
+!i10b 1
+Z65 !s108 1779727808.000000
+Z66 !s90 -reportprogress|300|-work|work|C:/Users/edonp/Documents/Projet ARM/PROJET ARM/src/unit_instruction/registre_PC.vhd|
+Z67 !s107 C:/Users/edonp/Documents/Projet ARM/PROJET ARM/src/unit_instruction/registre_PC.vhd|
+!i113 1
+R12
+R13
+Abehaviorial
+R1
+R2
+R3
+Z68 DEx4 work 5 regpc 0 22 5<XEF7CSCzVkOzCcETO_z2
+!i122 94
+l18
+L17 18
+VzGGkd^Ka:^Q<Riml4ab;h3
+!s100 1_WmkL=iAF<[TYnzPcF670
+R7
+32
+R39
+!i10b 1
+R65
+R66
+R67
+!i113 1
+R12
+R13
+Esignext
+Z69 w1779455515
+R1
+R2
+R3
+!i122 58
+R4
+Z70 8C:/Users/edonp/Documents/Projet ARM/PROJET ARM/src/signExt.vhd
+Z71 FC:/Users/edonp/Documents/Projet ARM/PROJET ARM/src/signExt.vhd
+l0
+L6 1
+V:Mh?ZO?Q92K=dRWMo<cgN3
+!s100 O5^mKMikUmQBdlHCI15Z`2
+R7
+32
+Z72 !s110 1779460906
+!i10b 1
+Z73 !s108 1779460905.000000
+Z74 !s90 -reportprogress|300|-work|work|C:/Users/edonp/Documents/Projet ARM/PROJET ARM/src/signExt.vhd|
+Z75 !s107 C:/Users/edonp/Documents/Projet ARM/PROJET ARM/src/signExt.vhd|
+!i113 1
+R12
+R13
+Abehaviorial
+R1
+R2
+R3
+DEx4 work 7 signext 0 22 :Mh?ZO?Q92K=dRWMo<cgN3
+!i122 58
+l20
+L19 4
+ViKFeHNmd8DB4H1>Vdl@dR1
+!s100 `F4YcUokTHWC3Ho7jVE>k3
+R7
+32
+R72
+!i10b 1
+R73
+R74
+R75
+!i113 1
+R12
+R13
+Etb_banc_de_registres
+Z76 w1778493315
+R1
+R2
+R3
+!i122 14
+R43
+Z77 8simu/tb_banc.vhd
+Z78 Fsimu/tb_banc.vhd
+l0
+L6 1
+VfgoBm[=j6U3XJC5>cmYQ@1
+!s100 hATZ35kNS<B6nTE`ZDCkT2
+R7
+31
+R46
+!i10b 1
+R47
+Z79 !s90 -reportprogress|300|-work|work|-93|simu/tb_banc.vhd|
+Z80 !s107 simu/tb_banc.vhd|
+!i113 1
+R50
+R13
+Abehavioral
+R1
+R2
+R3
+DEx4 work 20 tb_banc_de_registres 0 22 fgoBm[=j6U3XJC5>cmYQ@1
+!i122 14
+l38
+L9 134
+V9I@0[daM86@AgeH?ZCX7>0
+!s100 j^S1IhS4dXYR<SA3fW[X@1
+R7
+31
+R46
+!i10b 1
+R47
+R79
+R80
+!i113 1
+R50
+R13
+Etb_signext
+Z81 w1779456287
+R1
+R2
+R3
+!i122 45
+R4
+Z82 8simu/tb_signext.vhd
+Z83 Fsimu/tb_signext.vhd
+l0
+L9 1
+Vj8;P3PRJcIkBGFJ_2=;I[3
+!s100 NZ_6T;2`Y^S@UTlRd;aE02
+R7
+31
+Z84 !s110 1779456328
+!i10b 1
+Z85 !s108 1779456328.000000
+Z86 !s90 -reportprogress|300|-work|work|-93|simu/tb_signext.vhd|
+Z87 !s107 simu/tb_signext.vhd|
+!i113 1
+R50
+R13
+Abehavioral
+DEx4 work 7 signext 0 22 VbiVNB3S]De?;oen=Am^c1
+R1
+R2
+R3
+DEx4 work 10 tb_signext 0 22 j8;P3PRJcIkBGFJ_2=;I[3
+!i122 45
+l27
+L12 134
+VB1OMi7a;RkQADBh``Q3]D1
+!s100 5`1XHVX<NBK>FO^]IjX=f0
+R7
+31
+R84
+!i10b 1
+R85
+R86
+R87
+!i113 1
+R50
+R13
+Etb_ual
+Z88 w1778494187
+R1
+R2
+R3
+!i122 68
+R4
+Z89 8simu/tb_ual.vhd
+Z90 Fsimu/tb_ual.vhd
+l0
+L5 1
+VY6O6Q0VATh<G]4I4dOYD72
+!s100 SHPTERZW7@jT`B2hF0;?f0
+R7
+31
+Z91 !s110 1779464272
+!i10b 1
+Z92 !s108 1779464272.000000
+Z93 !s90 -reportprogress|300|-work|work|-93|simu/tb_ual.vhd|
+Z94 !s107 simu/tb_ual.vhd|
+!i113 1
+R50
+R13
+Abehavioral
+R1
+R2
+R3
+DEx4 work 6 tb_ual 0 22 Y6O6Q0VATh<G]4I4dOYD72
+!i122 68
+l27
+L8 77
+V=c5zF3S?@SF]lH3IKD;>l0
+!s100 J<=?fneGk@4I@Ej<m^R4i0
+R7
+31
+R91
+!i10b 1
+R92
+R93
+R94
+!i113 1
+R50
+R13
+Etop_instruc
+Z95 w1779728692
+R1
+R2
+R3
+!i122 106
+R4
+Z96 8C:/Users/edonp/Documents/Projet ARM/PROJET ARM/src/unit_instruction/top_instruc.vhd
+Z97 FC:/Users/edonp/Documents/Projet ARM/PROJET ARM/src/unit_instruction/top_instruc.vhd
+l0
+L5 1
+VWVgWAXN9^bd<YUXJ]8CEV0
+!s100 6T=C1TDKYQJ6l@9ma2]3g2
+R7
+32
+Z98 !s110 1779733941
+!i10b 1
+Z99 !s108 1779733941.000000
+Z100 !s90 -reportprogress|300|-work|work|C:/Users/edonp/Documents/Projet ARM/PROJET ARM/src/unit_instruction/top_instruc.vhd|
+Z101 !s107 C:/Users/edonp/Documents/Projet ARM/PROJET ARM/src/unit_instruction/top_instruc.vhd|
+!i113 1
+R12
+R13
+Atest
+R14
+R27
+R68
+R20
+R1
+R2
+R3
+DEx4 work 11 top_instruc 0 22 WVgWAXN9^bd<YUXJ]8CEV0
+!i122 106
+l24
+L17 46
+V<HP4N;60hoRMODzlF@jBO0
+!s100 G[20US;?[h;6DT73XU`Uz3
+R7
+32
+R98
+!i10b 1
+R99
+R100
+R101
+!i113 1
+R12
+R13
+Etop_level
+w1779465980
+R1
+R2
+R3
+!i122 77
+R4
+Z102 8C:/Users/edonp/Documents/Projet ARM/PROJET ARM/src/majPC.vhd
+Z103 FC:/Users/edonp/Documents/Projet ARM/PROJET ARM/src/majPC.vhd
+l0
+L5 1
+VX<G_6a9S9elhS]`MS]fa03
+!s100 mW[cfU6UaaVi@AZ>9o=gZ2
+R7
+32
+Z104 !s110 1779465982
+!i10b 1
+Z105 !s108 1779465982.000000
+Z106 !s90 -reportprogress|300|-work|work|C:/Users/edonp/Documents/Projet ARM/PROJET ARM/src/majPC.vhd|
+Z107 !s107 C:/Users/edonp/Documents/Projet ARM/PROJET ARM/src/majPC.vhd|
+!i113 1
+R12
+R13
+Atest
+w0
+R26
+R1
+R2
+R3
+DEx4 work 9 top_level 0 22 X<G_6a9S9elhS]`MS]fa03
+!i122 77
+l21
+R28
+V0FPO19kkQaZR5_SEKCUI>3
+!s100 h6Gg1K_hkH0K^NWLhV^lg2
+R7
+32
+R104
+!i10b 1
+R105
+R106
+R107
+!i113 1
+R12
+R13
+Eual
+Z108 w1778489800
+R1
+R2
+R3
+!i122 67
+R4
+Z109 8src/ual.vhd
+Z110 Fsrc/ual.vhd
+l0
+L5 1
+V1Wh1H:68m@ME_]3<kZZJ=0
+!s100 8z2k@gWNCJ;i[z^fNMn@X2
+R7
+31
+R91
+!i10b 1
+R92
+Z111 !s90 -reportprogress|300|-work|work|-93|src/ual.vhd|
+Z112 !s107 src/ual.vhd|
+!i113 1
+R50
+R13
+Aa1
+R1
+R2
+R3
+DEx4 work 3 ual 0 22 1Wh1H:68m@ME_]3<kZZJ=0
+!i122 67
+l19
+L18 51
+V6HI1bhYfVNUOKc9oSVO>I0
+!s100 j>WMT:^g^4X8XnQ28d;O11
+R7
+31
+R91
+!i10b 1
+R92
+R111
+R112
+!i113 1
+R50
+R13
